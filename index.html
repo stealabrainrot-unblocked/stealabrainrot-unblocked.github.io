@@ -636,7 +636,7 @@ function launch(){
   frame.allowFullscreen=true;
   frame.referrerPolicy='strict-origin-when-cross-origin';
   const current=location.origin+location.pathname;
-  frame.src="https://freeonlinewebtools.github.io/gamelist17.github.io/Steal-A-Brainrot/";
+  frame.src="games/steal-a-brainrot/index.html";
   screenBox.innerHTML='<div class="loading" role="status">Loading Steal Brainrot Original 3D…</div>';
   screenBox.append(frame);
   frame.addEventListener('load',()=>{screenBox.querySelector('.loading')?.remove()},{once:true});
